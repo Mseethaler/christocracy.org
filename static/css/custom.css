@@ -174,3 +174,23 @@ blockquote p {
     font-size: 1.9rem;
   }
 }
+
+/* Logo: inline SVG in layouts/partials/logo.html, so its colors follow light/dark mode */
+#R-logo svg {
+  display: block;
+  height: auto;
+  width: 15rem;
+  max-width: 100%;
+}
+body #R-logo svg .logo-letters {
+  fill: rgb(245, 245, 245) !important;
+}
+body #R-logo svg .logo-accent {
+  fill: rgb(217, 180, 91) !important;
+}
+:root[data-r-theme-variant='zen-light'] body #R-logo svg .logo-letters {
+  fill: rgb(28, 28, 28) !important;
+}
+:root[data-r-theme-variant='zen-light'] body #R-logo svg .logo-accent {
+  fill: rgb(154, 116, 32) !important;
+}
