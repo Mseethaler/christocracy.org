@@ -155,3 +155,22 @@ blockquote p {
 
 
 
+
+/* Page titles and headings: normal capitalization, smaller, bold */
+#R-body-inner > .flex-block-wrapper article h1 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-transform: none;
+}
+#R-body-inner article h2 {
+  font-size: 1.75rem;
+}
+#R-body-inner article h3 {
+  font-size: 1.4rem;
+}
+@media screen and (max-width: 47.999rem) {
+  #R-body-inner > .flex-block-wrapper article h1 {
+    font-size: 1.9rem;
+  }
+}

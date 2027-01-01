@@ -20,7 +20,7 @@ weight = 1
 # 20
 
 Paul moves from his hypothetical reality wherein the dead are not raised, to a
-postive declaration of the truth.
+positive declaration of the truth.
 
 <p class="greek">Νυνὶ δὲ Χριστὸς ἐγήγερται ἐκ νεκρῶν ἀπαρχὴ τῶν κεκοιμημένων.</p>
 
