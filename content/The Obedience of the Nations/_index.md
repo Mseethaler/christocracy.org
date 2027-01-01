@@ -17,7 +17,7 @@ all that He has commanded us.
 This is an attempt to map what an obedient nation looks like, for
 the purpose of guiding us to that end.
 
-*Disclaimer* I used AI for the generation of the tables and nested pages.
+*Disclaimer:* I used AI for the generation of the tables and nested pages.
 
 ## The End of Discipleship
 
