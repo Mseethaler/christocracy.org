@@ -17,6 +17,8 @@ all that He has commanded us.
 This is an attempt to map what an obedient nation looks like, for
 the purpose of guiding us to that end.
 
+*Disclaimer* I used AI for the generation of the tables and nested pages.
+
 ## The End of Discipleship
 
 The end of all creation is to glorify God, by reflecting His wisdom in
@@ -219,9 +221,6 @@ principle directs it.
 
 This is a normative matrix, to be used to map present capital and diagnose
 areas of necessary allocation.
-
-*Disclaimer* I used AI for the generation of the tables and nested pages, but
-not for the words.
 
 ## 6. The Confederacy
 
