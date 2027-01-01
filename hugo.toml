@@ -4,8 +4,11 @@ title = "Christocracy"
 theme = "hugo-theme-relearn"
 
 [params]
-  themeVariant = "zen-dark"
-  themeVariantSwitcher = true
+  # first entry is the default; two or more entries show the light/dark switcher in the sidebar
+  themeVariant = [
+    { identifier = "zen-dark", name = "Dark" },
+    { identifier = "zen-light", name = "Light" },
+  ]
   alwaysopen = "none"
   disableLandingPageIcon = false
   disableSectionMenuIcons = false
