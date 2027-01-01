@@ -150,27 +150,13 @@ each categorized upon a single principle.
 | Domain | Principle of Categorization | Fields |
 |---|---|---|
 | Missions* | Act of the gathering (Rom 10:14-15) | Sending; proclamation; apologetics; baptizing and receiving; church planting |
-|Worship| Elements of Worship (WCF 21) | Prayer and thanksgiving; reading
-of Scripture; preaching and hearing the Word; singing psalms and hymns and
-spritual songs; sacriments; observing the Lord's day, oaths, vows, fasts,
-thanksgiving |
-| Education | stage of developement and type of transmission | Early nurture;
-catechesis; grammar, logic, rhetoric; apprenticeships and vocational
-training; adult instruction |
-| Economy | Kind of productive work | Agriculture and land; building trades;
-crafts and manufacturing; commerce; professions; finance and capital;
-technology |
-| Mercy | Object of Need | The poor: the naked and hungry; widows and
-elderly; orphans and adoption; the unborn and mothers; the sick and
-disabled; strangers and hospotality; prisoners; disaster relief) |
-| Scholarship | Subject of inquiry | Theology; philosophy; history;
-jurisprudence; natural science; economics and social science; language and
-grammar |
-| Public Order** | Function of justice | Legislation; courts; policing;
-restitution and punishment; common defense; arbitration |
-| Public Cutlure | Medium of expression | Journalism; literature; music;
-visual arts; architecture; film and screen; digital media; festivals and
-custom; sports and recreation |
+|Worship| Elements of Worship (WCF 21) | Prayer and thanksgiving; reading of Scripture; preaching and hearing the Word; singing psalms and hymns and spritual songs; sacriments; observing the Lord's day, oaths, vows, fasts, thanksgiving |
+| Education | stage of developement and type of transmission | Early nurture; catechesis; grammar, logic, rhetoric; apprenticeships and vocational training; adult instruction |
+| Economy | Kind of productive work | Agriculture and land; building trades; crafts and manufacturing; commerce; professions; finance and capital; technology |
+| Mercy | Object of Need | The poor: the naked and hungry; widows and elderly; orphans and adoption; the unborn and mothers; the sick and disabled; strangers and hospotality; prisoners; disaster relief) |
+| Scholarship | Subject of inquiry | Theology; philosophy; history; jurisprudence; natural science; economics and social science; language and grammar |
+| Public Order** | Function of justice | Legislation; courts; policing; restitution and punishment; common defense; arbitration |
+| Public Cutlure | Medium of expression | Journalism; literature; music; visual arts; architecture; film and screen; digital media; festivals and custom; sports and recreation |
 
 *Scope, viz. inward (this nation) or outward (foreign nations), is an
 attribute of each Missions field. 
