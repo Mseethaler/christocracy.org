@@ -7,7 +7,12 @@ weight = 1
 
 The Faith, Once-For-All Handed Down to the Saints.
 
-Greetings, My name is Michael Seethaler, I am a follower of Christ. This 
+Greetings, My name is Michael Seethaler, I am a follower of Christ. 
+
+This site exists to serve directly the Christians of my nation, and indirectly, all those who hear my voice,
+by preaching and defending the faith and it's relation to natural life through the means of a variety of social media and publishing channels, for the subaltern purpose of discipling the nation and building up the people of God to maturity for the final purpose of the knowledge of the glory of Jesus Christ to be known throughout all the earth.
+
+2 Tim 4:1-5 Eph 5:11-16, Matt 28:18-20
 
 
 > What I tell you in the darkness, speak in the light; and what you hear whispered in your ear, proclaim upon the housetops.
@@ -21,8 +26,9 @@ May it build you up in the faith to conquer.
 
 ## Newsletter
 
-Sign up to my newsletter to receive updates on new content and other related news to the Christocracy project: [Newsletter opt in](https://list.christocracy.org/subscription/form)
-Note: the newsletter has an RSS feed.
+Sign up to my newsletter to receive updates on new content and related news to the Christocracy project: [Newsletter opt in](https://list.christocracy.org/subscription/form)
+
+The newsletter also has an RSS feed.
 
 ***
 <!---
@@ -35,6 +41,6 @@ If you'd like to join the private comms/networking server, [sign up here to begi
 
 ## Podcast
 
-I am experimenting with a podcast as well: [check out the Christocracy Podcast](https://pod.christocracy.org/@Christocracy)
+[Listen to the Christocracy Podcast](https://pod.christocracy.org/@Christocracy)
 
 
